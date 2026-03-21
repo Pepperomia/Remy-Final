@@ -8,6 +8,39 @@
 
 /* Begin PBXBuildFile section */
 		D4A7BAF22F40D4D100A6D7E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4A7BAF12F40D4D100A6D7E9 /* Assets.xcassets */; };
+		D4D9B5902F6EF5180016740F /* Assets2.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4D9B5702F6EF5180016740F /* Assets2.xcassets */; };
+		D4D9B5AF2F6EF5180016740F /* recipes_app_seed_final.db in Resources */ = {isa = PBXBuildFile; fileRef = D4D9B5872F6EF5180016740F /* recipes_app_seed_final.db */; };
+		D4D9B5B42F6EF5180016740F /* BounceButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5712F6EF5180016740F /* BounceButtonStyle.swift */; };
+		D4D9B5B52F6EF5180016740F /* EditRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B57B2F6EF5180016740F /* EditRecipeView.swift */; };
+		D4D9B5B62F6EF5180016740F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5892F6EF5180016740F /* RootView.swift */; };
+		D4D9B5B72F6EF5180016740F /* CategoryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5752F6EF5180016740F /* CategoryCard.swift */; };
+		D4D9B5B82F6EF5180016740F /* DeleteManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B57A2F6EF5180016740F /* DeleteManagementView.swift */; };
+		D4D9B5B92F6EF5180016740F /* Greetings_from_RemyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5832F6EF5180016740F /* Greetings_from_RemyApp.swift */; };
+		D4D9B5BA2F6EF5180016740F /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58B2F6EF5180016740F /* SearchView.swift */; };
+		D4D9B5BB2F6EF5180016740F /* WaveStripBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58F2F6EF5180016740F /* WaveStripBackground.swift */; };
+		D4D9B5BC2F6EF5180016740F /* RecipesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5882F6EF5180016740F /* RecipesListView.swift */; };
+		D4D9B5BD2F6EF5180016740F /* DatabaseBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5772F6EF5180016740F /* DatabaseBootstrap.swift */; };
+		D4D9B5BE2F6EF5180016740F /* SurpriseCardButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58D2F6EF5180016740F /* SurpriseCardButton.swift */; };
+		D4D9B5BF2F6EF5180016740F /* DeleteButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5792F6EF5180016740F /* DeleteButtonView.swift */; };
+		D4D9B5C12F6EF5180016740F /* CategoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5742F6EF5180016740F /* CategoriesView.swift */; };
+		D4D9B5C22F6EF5180016740F /* MainContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5842F6EF5180016740F /* MainContentView.swift */; };
+		D4D9B5C32F6EF5180016740F /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B57D2F6EF5180016740F /* GlassCard.swift */; };
+		D4D9B5C42F6EF5180016740F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5852F6EF5180016740F /* Models.swift */; };
+		D4D9B5C52F6EF5180016740F /* AddCuisineSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5442F6EF5180016740F /* AddCuisineSheet.swift */; };
+		D4D9B5C62F6EF5180016740F /* Untitled.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58E2F6EF5180016740F /* Untitled.swift */; };
+		D4D9B5C72F6EF5180016740F /* AppBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5462F6EF5180016740F /* AppBackground.swift */; };
+		D4D9B5C82F6EF5180016740F /* AppTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5482F6EF5180016740F /* AppTextFieldStyle.swift */; };
+		D4D9B5C92F6EF5180016740F /* AddCategorySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5432F6EF5180016740F /* AddCategorySheet.swift */; };
+		D4D9B5CB2F6EF5180016740F /* AppButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5472F6EF5180016740F /* AppButtonStyle.swift */; };
+		D4D9B5CC2F6EF5180016740F /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B57C2F6EF5180016740F /* FavoritesView.swift */; };
+		D4D9B5CD2F6EF5180016740F /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58C2F6EF5180016740F /* ShoppingListView.swift */; };
+		D4D9B5CF2F6EF5180016740F /* AddRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5452F6EF5180016740F /* AddRecipeView.swift */; };
+		D4D9B5D02F6EF5180016740F /* CuisinesManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5762F6EF5180016740F /* CuisinesManagementView.swift */; };
+		D4D9B5D12F6EF5180016740F /* DataBaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5782F6EF5180016740F /* DataBaseManager.swift */; };
+		D4D9B5D22F6EF5180016740F /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5862F6EF5180016740F /* RecipeDetailView.swift */; };
+		D4D9B5D32F6EF5180016740F /* CardAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5722F6EF5180016740F /* CardAnimation.swift */; };
+		D4D9B5D42F6EF5180016740F /* CategoriesManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5732F6EF5180016740F /* CategoriesManagementView.swift */; };
+		D4D9B5D52F6EF5180016740F /* SearchPillButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58A2F6EF5180016740F /* SearchPillButton.swift */; };
 		D4F1BB822F3A5FD000A4E49C /* libsqlite3.0.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D4F1BB812F3A5FD000A4E49C /* libsqlite3.0.tbd */; };
 /* End PBXBuildFile section */
 
@@ -30,42 +63,44 @@
 
 /* Begin PBXFileReference section */
 		D4A7BAF12F40D4D100A6D7E9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D4D9B5432F6EF5180016740F /* AddCategorySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCategorySheet.swift; sourceTree = "<group>"; };
+		D4D9B5442F6EF5180016740F /* AddCuisineSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCuisineSheet.swift; sourceTree = "<group>"; };
+		D4D9B5452F6EF5180016740F /* AddRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecipeView.swift; sourceTree = "<group>"; };
+		D4D9B5462F6EF5180016740F /* AppBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackground.swift; sourceTree = "<group>"; };
+		D4D9B5472F6EF5180016740F /* AppButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppButtonStyle.swift; sourceTree = "<group>"; };
+		D4D9B5482F6EF5180016740F /* AppTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTextFieldStyle.swift; sourceTree = "<group>"; };
+		D4D9B5702F6EF5180016740F /* Assets2.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets2.xcassets; sourceTree = "<group>"; };
+		D4D9B5712F6EF5180016740F /* BounceButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BounceButtonStyle.swift; sourceTree = "<group>"; };
+		D4D9B5722F6EF5180016740F /* CardAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardAnimation.swift; sourceTree = "<group>"; };
+		D4D9B5732F6EF5180016740F /* CategoriesManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesManagementView.swift; sourceTree = "<group>"; };
+		D4D9B5742F6EF5180016740F /* CategoriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesView.swift; sourceTree = "<group>"; };
+		D4D9B5752F6EF5180016740F /* CategoryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryCard.swift; sourceTree = "<group>"; };
+		D4D9B5762F6EF5180016740F /* CuisinesManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuisinesManagementView.swift; sourceTree = "<group>"; };
+		D4D9B5772F6EF5180016740F /* DatabaseBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseBootstrap.swift; sourceTree = "<group>"; };
+		D4D9B5782F6EF5180016740F /* DataBaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataBaseManager.swift; sourceTree = "<group>"; };
+		D4D9B5792F6EF5180016740F /* DeleteButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteButtonView.swift; sourceTree = "<group>"; };
+		D4D9B57A2F6EF5180016740F /* DeleteManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteManagementView.swift; sourceTree = "<group>"; };
+		D4D9B57B2F6EF5180016740F /* EditRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditRecipeView.swift; sourceTree = "<group>"; };
+		D4D9B57C2F6EF5180016740F /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		D4D9B57D2F6EF5180016740F /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		D4D9B5832F6EF5180016740F /* Greetings_from_RemyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Greetings_from_RemyApp.swift; sourceTree = "<group>"; };
+		D4D9B5842F6EF5180016740F /* MainContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContentView.swift; sourceTree = "<group>"; };
+		D4D9B5852F6EF5180016740F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D4D9B5862F6EF5180016740F /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		D4D9B5872F6EF5180016740F /* recipes_app_seed_final.db */ = {isa = PBXFileReference; lastKnownFileType = file; path = recipes_app_seed_final.db; sourceTree = "<group>"; };
+		D4D9B5882F6EF5180016740F /* RecipesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesListView.swift; sourceTree = "<group>"; };
+		D4D9B5892F6EF5180016740F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D4D9B58A2F6EF5180016740F /* SearchPillButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPillButton.swift; sourceTree = "<group>"; };
+		D4D9B58B2F6EF5180016740F /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		D4D9B58C2F6EF5180016740F /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
+		D4D9B58D2F6EF5180016740F /* SurpriseCardButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurpriseCardButton.swift; sourceTree = "<group>"; };
+		D4D9B58E2F6EF5180016740F /* Untitled.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Untitled.swift; sourceTree = "<group>"; };
+		D4D9B58F2F6EF5180016740F /* WaveStripBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveStripBackground.swift; sourceTree = "<group>"; };
 		D4F1BB482F3A5BA200A4E49C /* Greetings from Remy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Greetings from Remy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F1BB552F3A5BA200A4E49C /* Greetings from RemyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Greetings from RemyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F1BB5F2F3A5BA200A4E49C /* Greetings from RemyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Greetings from RemyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F1BB812F3A5FD000A4E49C /* libsqlite3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.0.tbd; path = usr/lib/libsqlite3.0.tbd; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		D46F9F212F5D791A00734E75 /* Exceptions for "Greetings from Remy" folder in "Greetings from Remy" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				CuisinesManagementView.swift,
-			);
-			target = D4F1BB472F3A5BA200A4E49C /* Greetings from Remy */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		D4F1BB4A2F3A5BA200A4E49C /* Greetings from Remy */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				D46F9F212F5D791A00734E75 /* Exceptions for "Greetings from Remy" folder in "Greetings from Remy" target */,
-			);
-			path = "Greetings from Remy";
-			sourceTree = "<group>";
-		};
-		D4F1BB582F3A5BA200A4E49C /* Greetings from RemyTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Greetings from RemyTests";
-			sourceTree = "<group>";
-		};
-		D4F1BB622F3A5BA200A4E49C /* Greetings from RemyUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Greetings from RemyUITests";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D4F1BB452F3A5BA200A4E49C /* Frameworks */ = {
@@ -93,21 +128,43 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		D41B88802F5D6D2200545DB4 /* New Group */ = {
-			isa = PBXGroup;
-			children = (
-				D4F1BB4A2F3A5BA200A4E49C /* Greetings from Remy */,
-			);
-			path = "New Group";
-			sourceTree = "<group>";
-		};
 		D4F1BB3F2F3A5BA200A4E49C = {
 			isa = PBXGroup;
 			children = (
+				D4D9B5432F6EF5180016740F /* AddCategorySheet.swift */,
+				D4D9B5442F6EF5180016740F /* AddCuisineSheet.swift */,
+				D4D9B5452F6EF5180016740F /* AddRecipeView.swift */,
+				D4D9B5462F6EF5180016740F /* AppBackground.swift */,
+				D4D9B5472F6EF5180016740F /* AppButtonStyle.swift */,
+				D4D9B5482F6EF5180016740F /* AppTextFieldStyle.swift */,
+				D4D9B5702F6EF5180016740F /* Assets2.xcassets */,
+				D4D9B5712F6EF5180016740F /* BounceButtonStyle.swift */,
+				D4D9B5722F6EF5180016740F /* CardAnimation.swift */,
+				D4D9B5732F6EF5180016740F /* CategoriesManagementView.swift */,
+				D4D9B5742F6EF5180016740F /* CategoriesView.swift */,
+				D4D9B5752F6EF5180016740F /* CategoryCard.swift */,
+				D4D9B5762F6EF5180016740F /* CuisinesManagementView.swift */,
+				D4D9B5772F6EF5180016740F /* DatabaseBootstrap.swift */,
+				D4D9B5782F6EF5180016740F /* DataBaseManager.swift */,
+				D4D9B5792F6EF5180016740F /* DeleteButtonView.swift */,
+				D4D9B57A2F6EF5180016740F /* DeleteManagementView.swift */,
+				D4D9B57B2F6EF5180016740F /* EditRecipeView.swift */,
+				D4D9B57C2F6EF5180016740F /* FavoritesView.swift */,
+				D4D9B57D2F6EF5180016740F /* GlassCard.swift */,
+				D4D9B5832F6EF5180016740F /* Greetings_from_RemyApp.swift */,
+				D4D9B5842F6EF5180016740F /* MainContentView.swift */,
+				D4D9B5852F6EF5180016740F /* Models.swift */,
+				D4D9B5862F6EF5180016740F /* RecipeDetailView.swift */,
+				D4D9B5872F6EF5180016740F /* recipes_app_seed_final.db */,
+				D4D9B5882F6EF5180016740F /* RecipesListView.swift */,
+				D4D9B5892F6EF5180016740F /* RootView.swift */,
+				D4D9B58A2F6EF5180016740F /* SearchPillButton.swift */,
+				D4D9B58B2F6EF5180016740F /* SearchView.swift */,
+				D4D9B58C2F6EF5180016740F /* ShoppingListView.swift */,
+				D4D9B58D2F6EF5180016740F /* SurpriseCardButton.swift */,
+				D4D9B58E2F6EF5180016740F /* Untitled.swift */,
+				D4D9B58F2F6EF5180016740F /* WaveStripBackground.swift */,
 				D4A7BAF12F40D4D100A6D7E9 /* Assets.xcassets */,
-				D41B88802F5D6D2200545DB4 /* New Group */,
-				D4F1BB582F3A5BA200A4E49C /* Greetings from RemyTests */,
-				D4F1BB622F3A5BA200A4E49C /* Greetings from RemyUITests */,
 				D4F1BB802F3A5FD000A4E49C /* Frameworks */,
 				D4F1BB492F3A5BA200A4E49C /* Products */,
 			);
@@ -146,9 +203,6 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				D4F1BB4A2F3A5BA200A4E49C /* Greetings from Remy */,
-			);
 			name = "Greetings from Remy";
 			packageProductDependencies = (
 			);
@@ -169,9 +223,6 @@
 			dependencies = (
 				D4F1BB572F3A5BA200A4E49C /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				D4F1BB582F3A5BA200A4E49C /* Greetings from RemyTests */,
-			);
 			name = "Greetings from RemyTests";
 			packageProductDependencies = (
 			);
@@ -191,9 +242,6 @@
 			);
 			dependencies = (
 				D4F1BB612F3A5BA200A4E49C /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				D4F1BB622F3A5BA200A4E49C /* Greetings from RemyUITests */,
 			);
 			name = "Greetings from RemyUITests";
 			packageProductDependencies = (
@@ -254,6 +302,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D4D9B5902F6EF5180016740F /* Assets2.xcassets in Resources */,
+				D4D9B5AF2F6EF5180016740F /* recipes_app_seed_final.db in Resources */,
 				D4A7BAF22F40D4D100A6D7E9 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -279,6 +329,37 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D4D9B5B42F6EF5180016740F /* BounceButtonStyle.swift in Sources */,
+				D4D9B5B52F6EF5180016740F /* EditRecipeView.swift in Sources */,
+				D4D9B5B62F6EF5180016740F /* RootView.swift in Sources */,
+				D4D9B5B72F6EF5180016740F /* CategoryCard.swift in Sources */,
+				D4D9B5B82F6EF5180016740F /* DeleteManagementView.swift in Sources */,
+				D4D9B5B92F6EF5180016740F /* Greetings_from_RemyApp.swift in Sources */,
+				D4D9B5BA2F6EF5180016740F /* SearchView.swift in Sources */,
+				D4D9B5BB2F6EF5180016740F /* WaveStripBackground.swift in Sources */,
+				D4D9B5BC2F6EF5180016740F /* RecipesListView.swift in Sources */,
+				D4D9B5BD2F6EF5180016740F /* DatabaseBootstrap.swift in Sources */,
+				D4D9B5BE2F6EF5180016740F /* SurpriseCardButton.swift in Sources */,
+				D4D9B5BF2F6EF5180016740F /* DeleteButtonView.swift in Sources */,
+				D4D9B5C12F6EF5180016740F /* CategoriesView.swift in Sources */,
+				D4D9B5C22F6EF5180016740F /* MainContentView.swift in Sources */,
+				D4D9B5C32F6EF5180016740F /* GlassCard.swift in Sources */,
+				D4D9B5C42F6EF5180016740F /* Models.swift in Sources */,
+				D4D9B5C52F6EF5180016740F /* AddCuisineSheet.swift in Sources */,
+				D4D9B5C62F6EF5180016740F /* Untitled.swift in Sources */,
+				D4D9B5C72F6EF5180016740F /* AppBackground.swift in Sources */,
+				D4D9B5C82F6EF5180016740F /* AppTextFieldStyle.swift in Sources */,
+				D4D9B5C92F6EF5180016740F /* AddCategorySheet.swift in Sources */,
+				D4D9B5CB2F6EF5180016740F /* AppButtonStyle.swift in Sources */,
+				D4D9B5CC2F6EF5180016740F /* FavoritesView.swift in Sources */,
+				D4D9B5CD2F6EF5180016740F /* ShoppingListView.swift in Sources */,
+				D4D9B5CF2F6EF5180016740F /* AddRecipeView.swift in Sources */,
+				D4D9B5D02F6EF5180016740F /* CuisinesManagementView.swift in Sources */,
+				D4D9B5D12F6EF5180016740F /* DataBaseManager.swift in Sources */,
+				D4D9B5D22F6EF5180016740F /* RecipeDetailView.swift in Sources */,
+				D4D9B5D32F6EF5180016740F /* CardAnimation.swift in Sources */,
+				D4D9B5D42F6EF5180016740F /* CategoriesManagementView.swift in Sources */,
+				D4D9B5D52F6EF5180016740F /* SearchPillButton.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

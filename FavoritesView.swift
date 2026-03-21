@@ -95,7 +95,7 @@ struct FavoritesView: View {
                 .font(.title2.bold())
                 .foregroundStyle(
                     LinearGradient(
-                        colors: [.black, .brown],
+                        colors: [.primary, .brown],
                         startPoint: .leading,
                         endPoint: .trailing
                     )
@@ -109,7 +109,7 @@ struct FavoritesView: View {
                     .font(.headline)
                     .foregroundStyle(
                         LinearGradient(
-                            colors: [.black, .brown],
+                            colors: [.primary, .brown],
                             startPoint: .leading,
                             endPoint: .trailing
                         )

@@ -240,7 +240,7 @@ struct CategoriesView: View {
                     .foregroundStyle(
                         LinearGradient(
                             colors: [
-                                .black,
+                                .primary,
                                 .brown
                             ],
                             startPoint: .leading,
@@ -253,7 +253,7 @@ struct CategoriesView: View {
                     .foregroundStyle(
                         LinearGradient(
                             colors: [
-                                .black.opacity(0.8),
+                                .primary.opacity(0.8),
                                 .brown.opacity(0.8)
                             ],
                             startPoint: .leading,

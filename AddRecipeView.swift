@@ -220,7 +220,7 @@ extension AddRecipeView {
                     .font(.title.bold())
                     .foregroundStyle(
                         LinearGradient(
-                            colors: [.black, .brown],
+                            colors: [.primary, .brown],
                             startPoint: .leading,
                             endPoint: .trailing
                         )
