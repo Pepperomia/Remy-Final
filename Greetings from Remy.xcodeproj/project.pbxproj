@@ -42,6 +42,7 @@
 		D4D9B5D42F6EF5180016740F /* CategoriesManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B5732F6EF5180016740F /* CategoriesManagementView.swift */; };
 		D4D9B5D52F6EF5180016740F /* SearchPillButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D9B58A2F6EF5180016740F /* SearchPillButton.swift */; };
 		D4F1BB822F3A5FD000A4E49C /* libsqlite3.0.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D4F1BB812F3A5FD000A4E49C /* libsqlite3.0.tbd */; };
+		D4F6DF2D2F79B9F2009DC065 /* RecipeCardRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F6DF2C2F79B9EF009DC065 /* RecipeCardRow.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -100,6 +101,7 @@
 		D4F1BB552F3A5BA200A4E49C /* Greetings from RemyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Greetings from RemyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F1BB5F2F3A5BA200A4E49C /* Greetings from RemyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Greetings from RemyUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F1BB812F3A5FD000A4E49C /* libsqlite3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.0.tbd; path = usr/lib/libsqlite3.0.tbd; sourceTree = SDKROOT; };
+		D4F6DF2C2F79B9EF009DC065 /* RecipeCardRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCardRow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -134,6 +136,7 @@
 				D4D9B5432F6EF5180016740F /* AddCategorySheet.swift */,
 				D4D9B5442F6EF5180016740F /* AddCuisineSheet.swift */,
 				D4D9B5452F6EF5180016740F /* AddRecipeView.swift */,
+				D4F6DF2C2F79B9EF009DC065 /* RecipeCardRow.swift */,
 				D4D9B5462F6EF5180016740F /* AppBackground.swift */,
 				D4D9B5472F6EF5180016740F /* AppButtonStyle.swift */,
 				D4D9B5482F6EF5180016740F /* AppTextFieldStyle.swift */,
@@ -353,6 +356,7 @@
 				D4D9B5CB2F6EF5180016740F /* AppButtonStyle.swift in Sources */,
 				D4D9B5CC2F6EF5180016740F /* FavoritesView.swift in Sources */,
 				D4D9B5CD2F6EF5180016740F /* ShoppingListView.swift in Sources */,
+				D4F6DF2D2F79B9F2009DC065 /* RecipeCardRow.swift in Sources */,
 				D4D9B5CF2F6EF5180016740F /* AddRecipeView.swift in Sources */,
 				D4D9B5D02F6EF5180016740F /* CuisinesManagementView.swift in Sources */,
 				D4D9B5D12F6EF5180016740F /* DataBaseManager.swift in Sources */,

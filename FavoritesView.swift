@@ -7,80 +7,20 @@ struct FavoritesView: View {
     @State private var errorText: String?
 
     var body: some View {
-
         NavigationStack {
 
-            GeometryReader { geo in
+            VStack(spacing: 0) {
 
-                ZStack {
+                header
+                    .padding(.top, 6)
 
-                    AppBackground(.list)
+                Divider()
 
-                    // HEADER
-                    VStack {
-
-                        header
-
-                        Spacer()
-                    }
-                    .padding(.top, geo.safeAreaInsets.top)
-
-                    // Если есть избранные рецепты, показываем их
-                    if !items.isEmpty {
-                        ScrollView {
-                            LazyVStack(spacing: 12) {
-                                ForEach(items) { recipe in
-                                    NavigationLink {
-                                        RecipeDetailView(recipeId: recipe.id)
-                                    } label: {
-                                        favoriteRecipeRow(recipe)
-                                    }
-                                    .buttonStyle(PlainButtonStyle())
-                                }
-                            }
-                            .padding(.horizontal, 20)
-                            .padding(.top, 100)
-                        }
-                    } else {
-                        // Отображаем красивый пустой экран только если нет избранных
-                        // TOP MOUSE
-                        topMouse
-                            .position(
-                                x: 70,
-                                y: geo.safeAreaInsets.top + 52
-                            )
-
-                        // CENTER TEXT
-                        centerText
-                            .position(
-                                x: geo.size.width / 2,
-                                y: geo.size.height / 2
-                            )
-
-                        // BOTTOM MOUSE
-                        bottomMouse
-                            .position(
-                                x: geo.size.width / 2,
-                                y: geo.size.height - geo.safeAreaInsets.bottom - 84
-                            )
-                    }
-
-                    // Индикатор загрузки
-                    if isLoading {
-                        ProgressView()
-                            .position(x: geo.size.width / 2, y: geo.size.height / 2)
-                    }
-
-                    // Сообщение об ошибке
-                    if let errorText = errorText {
-                        Text(errorText)
-                            .foregroundStyle(.red)
-                            .font(.caption)
-                            .position(x: geo.size.width / 2, y: geo.size.height - 100)
-                    }
-                }
+                resultsSection
             }
-            .navigationBarHidden(true)
+            .background(AppBackground(.list))
+            .navigationTitle("Избранное")
+            .navigationBarTitleDisplayMode(.inline)
         }
         .onAppear {
             loadFavorites()
@@ -91,126 +31,107 @@ struct FavoritesView: View {
 
     private var header: some View {
         HStack {
+
             Text("Избранное")
-                .font(.title2.bold())
-                .foregroundStyle(
-                    LinearGradient(
-                        colors: [.primary, .brown],
-                        startPoint: .leading,
-                        endPoint: .trailing
-                    )
-                )
-            
+                .font(.title3.weight(.semibold))
+
             Spacer()
-            
-            // Показываем количество избранных рецептов, если они есть
+
             if !items.isEmpty {
                 Text("\(items.count)")
-                    .font(.headline)
-                    .foregroundStyle(
-                        LinearGradient(
-                            colors: [.primary, .brown],
-                            startPoint: .leading,
-                            endPoint: .trailing
-                        )
-                    )
-                    .padding(.horizontal, 12)
+                    .font(.caption.weight(.medium))
+                    .padding(.horizontal, 10)
                     .padding(.vertical, 6)
-                    .background(
+                    .background(.ultraThinMaterial)
+                    .clipShape(Capsule())
+                    .overlay(
                         Capsule()
-                            .fill(.regularMaterial)
+                            .stroke(Color.white.opacity(0.2), lineWidth: 1)
                     )
             }
         }
-        .padding(.horizontal, 124)
+        .padding(.horizontal, 16)
     }
 
-    // MARK: TOP MOUSE
+    // MARK: RESULTS
 
-    private var topMouse: some View {
+    private var resultsSection: some View {
+        ScrollView(showsIndicators: false) {
 
-        Image("mouse_love")
-            .resizable()
-            .scaledToFit()
-            .frame(width: 110)
-    }
+            VStack(spacing: 20) {
 
-    // MARK: CENTER TEXT
+                if isLoading {
 
-    private var centerText: some View {
+                    ProgressView()
+                        .frame(maxWidth: .infinity)
+                        .padding(.top, 40)
 
-        VStack(spacing: 12) {
+                } else if let errorText {
 
-            Text("Пока пусто")
-                .font(.headline)
+                    Text(errorText)
+                        .foregroundStyle(.red)
+                        .padding(.top, 20)
 
-            Text("Добавьте любимые рецепты")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                } else if items.isEmpty {
+
+                    emptyState
+
+                } else {
+
+                    // Заголовок как в RecipesList
+                    HStack {
+
+                        Spacer()
+
+                            Text("\(items.count) рецептов")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                        }
+
+                    LazyVStack(spacing: 12) {
+
+                        ForEach(items) { recipe in
+                            NavigationLink {
+                                RecipeDetailView(recipeId: recipe.id)
+                            } label: {
+                                RecipeCardRow(recipe: recipe)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.bottom, 20)
         }
     }
 
-    // MARK: BOTTOM MOUSE
+    // MARK: EMPTY
 
-    private var bottomMouse: some View {
+    private var emptyState: some View {
+        VStack(spacing: 20) {
 
-        Image("mouse_look")
-            .resizable()
-            .scaledToFit()
-            .frame(width: 560)
-    }
+            Image("mouse_love")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 110)
 
-    // MARK: - Recipe Row for Favorites
-
-    private func favoriteRecipeRow(_ recipe: RecipeRow) -> some View {
-        HStack {
-            VStack(alignment: .leading, spacing: 6) {
-                Text(recipe.title)
+            VStack(spacing: 8) {
+                Text("Пока пусто")
                     .font(.headline)
-                    .foregroundStyle(.primary)
 
-                HStack(spacing: 8) {
-                    Label(recipe.timeText, systemImage: "clock")
-                        .font(.caption)
-
-                    if let calories = recipe.calories, calories > 0 {
-                        Text("•")
-                            .foregroundStyle(.secondary)
-                        Label("\(calories) ккал", systemImage: "flame")
-                            .font(.caption)
-                            .foregroundStyle(.orange)
-                    }
-
-                    Text("•")
-                        .foregroundStyle(.secondary)
-
-                    Text(recipe.difficultyText)
-                        .font(.caption)
-                }
-                .foregroundStyle(.secondary)
+                Text("Добавьте любимые рецепты")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
             }
 
-            Spacer()
-
-            Image(systemName: "chevron.right")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-
-            // Добавляем маленькое сердечко для красоты
-            Image(systemName: "heart.fill")
-                .font(.caption2)
-                .foregroundStyle(.red)
-                .offset(x: -4)
+            Image("mouse_look")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 200)
         }
-        .padding()
-        .background(
-            RoundedRectangle(cornerRadius: 20)
-                .fill(.regularMaterial)
-        )
-        .overlay(
-            RoundedRectangle(cornerRadius: 20)
-                .stroke(Color.white.opacity(0.2), lineWidth: 1)
-        )
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 40)
     }
 
     // MARK: DATA
@@ -235,8 +156,4 @@ struct FavoritesView: View {
             }
         }
     }
-}
-
-#Preview {
-    FavoritesView()
 }
